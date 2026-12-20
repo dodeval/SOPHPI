@@ -17,6 +17,7 @@
     <project name="SOPHPI-flatbuffers" path="flatbuffers" remote_url="git@github.com:dodeval/" revision="licheervnano"/>
     <project name="SOPHPI-projects" path="projects" remote_url="git@github.com:dodeval/" revision="master"/>
     <project name="SOPHPI-isp" path="cvi_mpi/modules/isp" remote_url="git@github.com:dodeval/" revision="licheervnano"/>
+    <project name="SOPHPI-ramdisk" path="ramdisk" remote_url="git@github.com:dodeval/" revision="licheervnano"/>
     <!-- Добавь сюда SOPHPI-build или другие, если ты их тоже форкнул -->
 
     <!-- ОРИГИНАЛЬНЫЕ РЕПОЗИТОРИИ (Тянем напрямую от Sophgo) -->
@@ -27,7 +28,6 @@
     <project name="fsbl"/>
     <project name="opensbi"/>
     <project name="osdrv"/>
-    <project name="ramdisk"/>
     <project name="oss" revision="master"/>
     <project name="isp_tuning"/>
     <project name="cvibuilder" path="cvibuilder"/>
