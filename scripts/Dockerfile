@@ -14,7 +14,7 @@ RUN apt-get update -y && apt-get install -y \
     chrpath socat iputils-ping python3-git python3-jinja2 python3-subunit \
     zstd liblz4-tool libacl1 parted erofs-utils genext2fs mtools fatcat \
     ckermit neovim cscope asciinema libconfuse-dev dosfstools gettext \
-    autoconf-archive clang u-boot-tools libgmp-dev libmpc-dev \
+    autoconf-archive clang u-boot-tools libgmp-dev libmpc-dev gcc-11-plugin-dev \
     python3-pyelftools python3-cryptography zlib1g-dev libffi-dev \
     xz-utils bzip2 lzop xxd bsdmainutils sudo \
     && apt-get clean && rm -rf /var/lib/apt/lists/*
