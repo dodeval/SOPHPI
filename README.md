@@ -11,29 +11,16 @@ mkdir -p <WORKSPACE>
 cd <WORKSPACE>
 git clone -b licheervnano git@github.com:dodeval/SOPHPI.git sophpi
 ./sophpi/scripts/repo_clone.sh --gitclone sophpi/scripts/subtree-licheervnano.xml --reproduce sophpi/scripts/git_version_licheervnano.txt
-cd sophpi/scripts
-docker build \
-  --build-arg USER_NAME=$(id -un) \
-  --build-arg USER_ID=$(id -u) \
-  --build-arg GROUP_NAME=$(id -gn) \
-  --build-arg GROUP_ID=$(id -g) \
-  -t sophgo-build .
-docker run -it \
-  --name sophpi-build \
-  -v "$HOME:$HOME" \
-  -v "$(pwd):$(pwd)" \
-  -w "$(pwd)" \
-  sophgo-build:latest bash
+./sophpi/scripts/run_docker.sh
 ```
 
 步骤二:
 
 ``` bash
 source build/envsetup_soc.sh
-defconfig sg2002_wevb_riscv64_sd
+defconfig sg2002_sophpid_riscv64_sd
 clean_all
 build_all
-pack_burn_image
 ```
 
 ## V410 SDK 编译步骤
